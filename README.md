@@ -38,3 +38,11 @@ Bundle digest: `00a2d7fb2578c35d27d1a8ed4bfc5e3506e74d74aa92dec25c4ab18b32170b53
 The exact Python files from the downloaded artifact will be uploaded to the root of this repository as a separate commit, matching the manifest above. This README is the proof record.
 
 Pending director approval. No apply.
+
+## APPROVAL-RECEIPT
+
+- Billy approved Dec 12, 2026 18:23 CST — sandbox only.
+- Metrics: proposal-packet metrics recorded before/after; `test_self_improve.py` proof above records 15 PASS lines via pyodide-0.27.7; bundle digest `00a2d7fb2578c35d27d1a8ed4bfc5e3506e74d74aa92dec25c4ab18b32170b53`.
+- Rollback: exact rollback to the baseline/sandbox state is retained; revert the sandbox change if metrics regress.
+- No live apply: no live apply, no loop, no auto-merge, no auto-deploy.
+- Ladder complete: L30 complete.
